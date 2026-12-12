@@ -11,7 +11,7 @@ I am interested in probability theory and its applications to physics and biolog
 ## Work in Progress
 1. **First-Order Paracontrolled Calculus and (g)PAM on Fractals**. *(In preparation. Preprint coming soon.)*
 2. **Spatial modeling for virus infection with multiple stages**, with Louis Fan and John Yin. *(In preparation)*
-3. **Universality of stochastic FKPP equation**, with Louis Fan and Adrián González Casanova. *(In preparation)*
+3. **Universality of stochastic FKPP equation**, with Louis Fan and Adrián González Casanova. *(In preparation. Preprint coming soon.)*
 
 ## Publications and Preprints
 
